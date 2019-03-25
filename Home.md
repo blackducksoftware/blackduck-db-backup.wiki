@@ -15,7 +15,7 @@ Use kubernetes/even_better_postgresql_dump_backup.sh
 * Storage location sufficiently large to hold database dumps and accessible from aforementioned host
 
 '''
-usage: kubernetes/even_better_postgresql_dump_backup.sh namespace targetDir dbname [prefix] [retainqty]
+`usage: kubernetes/even_better_postgresql_dump_backup.sh namespace targetDir dbname [prefix] [retainqty]`
 '''
 
 ## Parameters
