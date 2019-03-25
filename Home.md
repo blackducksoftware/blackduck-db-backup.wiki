@@ -14,9 +14,8 @@ Use kubernetes/even_better_postgresql_dump_backup.sh
 * A host that can execute **kubectl** pointing to the cluster that Blackduck is running on.
 * Storage location sufficiently large to hold database dumps and accessible from aforementioned host
 
-'''
-`usage: kubernetes/even_better_postgresql_dump_backup.sh namespace targetDir dbname [prefix] [retainqty]`
-'''
+`usage: 
+     kubernetes/even_better_postgresql_dump_backup.sh namespace targetDir dbname [prefix] [retainqty]`
 
 ## Parameters
 
@@ -33,10 +32,7 @@ retinqty  - number of files to retain for each prefix in use
 
 ## Operation
 
-the script will generate database dumps and name them as
-'''
-${prefix}_${dbname}_${timestamp}.dump
-'''
+the script will generate database dumps and name them as `${prefix}_${dbname}_${timestamp}.dump`
 
-After successful completion of the dump it will count number of dump files with the same pattern and keep it at $retainqty 
+After successful completion of the dump it will count number of dump files with the same pattern and keep it at `$retainqty`
 
